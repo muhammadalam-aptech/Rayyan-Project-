@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizations - Path To Peaks</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-triangle-fill text-warning"></i>
+                <span class="text-warning">Path To Peaks</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="records.html">Records</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="organizations.html">Organizations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="guidelines.html">Guidelines</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header" style="background-image: url('https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=1920&q=80');">
+        <div class="container text-center text-white">
+            <h1 class="display-3 fw-bold">Organizations & Clubs</h1>
+            <p class="lead text-white-50">Connect with mountaineering communities around the world</p>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <ul class="nav nav-pills justify-content-center mb-5" id="orgTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="map-tab" data-bs-toggle="pill" data-bs-target="#mapView" type="button">
+                        <i class="bi bi-geo-alt me-2"></i>Map View
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="list-tab" data-bs-toggle="pill" data-bs-target="#listView" type="button">
+                        <i class="bi bi-building me-2"></i>All Organizations
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="stories-tab" data-bs-toggle="pill" data-bs-target="#storiesView" type="button">
+                        <i class="bi bi-check-circle me-2"></i>Success Stories
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="orgTabContent">
+                <div class="tab-pane fade show active" id="mapView" role="tabpanel">
+                    <div class="row g-0">
+                        <div class="col-lg-8">
+                            <div id="map"></div>
+                        </div>
+                        <div class="col-lg-4 bg-light p-4">
+                            <h5 class="mb-4">Select an Organization</h5>
+                            <div id="org-sidebar">
+                                <p class="text-muted">Click on a marker on the map to view organization details.</p>
+                                <div class="list-group" id="org-list"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="listView" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card org-card h-100 border">
+                                <div class="card-body p-4">
+                                    <span class="badge bg-primary mb-2">Club</span>
+                                    <h5 class="fw-bold">Alpine Club of Great Britain</h5>
+                                    <p class="text-muted small">The world's first mountaineering club, founded in 1857.</p>
+                                    <p class="small"><i class="bi bi-geo-alt text-warning me-2"></i>London, United Kingdom</p>
+                                    <a href="https://www.alpine-club.org.uk" target="_blank" class="btn btn-sm btn-outline-warning">
+                                        <i class="bi bi-globe me-1"></i>Visit Website
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card org-card h-100 border">
+                                <div class="card-body p-4">
+                                    <span class="badge bg-purple text-white mb-2">Federation</span>
+                                    <h5 class="fw-bold">American Alpine Club</h5>
+                                    <p class="text-muted small">Leading organization for climbing and mountaineering in America.</p>
+                                    <p class="small"><i class="bi bi-geo-alt text-warning me-2"></i>Golden, Colorado, USA</p>
+                                    <a href="https://americanalpineclub.org" target="_blank" class="btn btn-sm btn-outline-warning">
+                                        <i class="bi bi-globe me-1"></i>Visit Website
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card org-card h-100 border">
+                                <div class="card-body p-4">
+                                    <span class="badge bg-success mb-2">Training Center</span>
+                                    <h5 class="fw-bold">Himalayan Mountaineering Institute</h5>
+                                    <p class="text-muted small">Premier mountaineering training institute in the Himalayas.</p>
+                                    <p class="small"><i class="bi bi-geo-alt text-warning me-2"></i>Darjeeling, India</p>
+                                    <a href="#" target="_blank" class="btn btn-sm btn-outline-warning">
+                                        <i class="bi bi-globe me-1"></i>Visit Website
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card org-card h-100 border">
+                                <div class="card-body p-4">
+                                    <span class="badge bg-purple text-white mb-2">Federation</span>
+                                    <h5 class="fw-bold">Nepal Mountaineering Association</h5>
+                                    <p class="text-muted small">Governing body for mountaineering expeditions in Nepal.</p>
+                                    <p class="small"><i class="bi bi-geo-alt text-warning me-2"></i>Kathmandu, Nepal</p>
+                                    <a href="#" target="_blank" class="btn btn-sm btn-outline-warning">
+                                        <i class="bi bi-globe me-1"></i>Visit Website
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card org-card h-100 border">
+                                <div class="card-body p-4">
+                                    <span class="badge bg-primary mb-2">Club</span>
+                                    <h5 class="fw-bold">Swiss Alpine Club</h5>
+                                    <p class="text-muted small">One of the largest mountaineering clubs with over 150,000 members.</p>
+                                    <p class="small"><i class="bi bi-geo-alt text-warning me-2"></i>Bern, Switzerland</p>
+                                    <a href="https://www.sac-cas.ch" target="_blank" class="btn btn-sm btn-outline-warning">
+                                        <i class="bi bi-globe me-1"></i>Visit Website
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card org-card h-100 border">
+                                <div class="card-body p-4">
+                                    <span class="badge bg-warning text-dark mb-2">Guide Service</span>
+                                    <h5 class="fw-bold">International Mountain Guides</h5>
+                                    <p class="text-muted small">Professional guiding services for expeditions worldwide.</p>
+                                    <p class="small"><i class="bi bi-geo-alt text-warning me-2"></i>Ashford, Washington, USA</p>
+                                    <a href="https://mountainguides.com" target="_blank" class="btn btn-sm btn-outline-warning">
+                                        <i class="bi bi-globe me-1"></i>Visit Website
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="storiesView" role="tabpanel">
+                    <div class="text-center mb-5">
+                        <h2 class="fw-bold">Success Stories</h2>
+                        <p class="text-muted">Inspiring expeditions and achievements from mountaineering organizations</p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-12">
+                            <div class="card story-card border-0 shadow-sm overflow-hidden">
+                                <div class="row g-0">
+                                    <div class="col-md-4">
+                                        <img src="https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=600&q=80" class="img-fluid h-100 object-fit-cover" alt="Expedition">
+                                    </div>
+                                    <div class="col-md-8">
+                                        <div class="card-body p-4">
+                                            <div class="d-flex gap-2 mb-3">
+                                                <span class="badge bg-light text-dark"><i class="bi bi-calendar me-1"></i>May 2023</span>
+                                                <span class="badge bg-warning text-dark">Mount Everest</span>
+                                            </div>
+                                            <h4 class="fw-bold">Historic Women's Everest Expedition</h4>
+                                            <p class="text-muted small mb-2">by American Alpine Club</p>
+                                            <p class="text-muted">A groundbreaking all-women expedition successfully summited Everest, inspiring the next generation of female mountaineers worldwide.</p>
+                                            <div class="d-flex gap-4">
+                                                <span><i class="bi bi-people text-warning me-2"></i>12 participants</span>
+                                                <span><i class="bi bi-check-circle text-success me-2"></i>92% success rate</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="card story-card border-0 shadow-sm overflow-hidden">
+                                <div class="row g-0">
+                                    <div class="col-md-4">
+                                        <img src="https://images.unsplash.com/photo-1522163182402-834f871fd851?w=600&q=80" class="img-fluid h-100 object-fit-cover" alt="K2 Expedition">
+                                    </div>
+                                    <div class="col-md-8">
+                                        <div class="card-body p-4">
+                                            <div class="d-flex gap-2 mb-3">
+                                                <span class="badge bg-light text-dark"><i class="bi bi-calendar me-1"></i>July 2022</span>
+                                                <span class="badge bg-warning text-dark">K2</span>
+                                            </div>
+                                            <h4 class="fw-bold">Winter K2 Expedition Success</h4>
+                                            <p class="text-muted small mb-2">by Nepal Mountaineering Association</p>
+                                            <p class="text-muted">Nepali climbing team made history with the first winter summit of K2, the world's second-highest and most dangerous peak.</p>
+                                            <div class="d-flex gap-4">
+                                                <span><i class="bi bi-people text-warning me-2"></i>10 participants</span>
+                                                <span><i class="bi bi-check-circle text-success me-2"></i>100% success rate</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="mb-3">
+                        <i class="bi bi-triangle-fill text-warning me-2"></i>
+                        <span class="text-warning">Path To Peaks</span>
+                    </h5>
+                    <p class="text-white-50 small">Your comprehensive guide to the world of mountaineering. Explore, learn, and conquer new heights.</p>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="mb-3">Explore</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+                        <li><a href="records.html" class="text-white-50 text-decoration-none">Records</a></li>
+                        <li><a href="gallery.html" class="text-white-50 text-decoration-none">Gallery</a></li>
+                        <li><a href="news.html" class="text-white-50 text-decoration-none">News</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="mb-3">Resources</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="organizations.html" class="text-white-50 text-decoration-none">Organizations</a></li>
+                        <li><a href="guidelines.html" class="text-white-50 text-decoration-none">Guidelines</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="mb-3">Contact</h6>
+                    <ul class="list-unstyled small text-white-50">
+                        <li><i class="bi bi-envelope text-warning me-2"></i>info@pathtopeaks.com</li>
+                        <li><i class="bi bi-telephone text-warning me-2"></i>+123 456 789</li>
+                        <li><i class="bi bi-geo-alt text-warning me-2"></i>Mountain View, Colorado, USA</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="container text-center">
+            <div class="mb-3">
+                <a href="#" class="text-white me-3"><i class="bi bi-facebook fs-4"></i></a>
+                <a href="#" class="text-white me-3"><i class="bi bi-twitter fs-4"></i></a>
+                <a href="#" class="text-white me-3"><i class="bi bi-instagram fs-4"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-linkedin fs-4"></i></a>
+            </div>
+            <hr class="my-4 border-secondary">
+            <p class="text-center text-white-50 small mb-0">©2025 Path To Peaks. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

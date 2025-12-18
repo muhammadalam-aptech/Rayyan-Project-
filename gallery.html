@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Path To Peaks</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-triangle-fill text-warning"></i>
+                <span>Path To Peaks</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="records.html">Records</a></li>
+                    <li class="nav-item"><a class="nav-link" href="organizations.html">Organizations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="guidelines.html">Guidelines</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=80');">
+        <div class="container text-center text-white">
+            <h1 class="display-3 fw-bold">Gallery</h1>
+            <p class="lead text-white-50">Stunning visuals from expeditions around the world</p>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <ul class="nav nav-pills justify-content-center mb-4" id="galleryTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="images-tab" data-bs-toggle="pill" data-bs-target="#images" type="button">
+                        <i class="bi bi-images me-2"></i>Images
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="videos-tab" data-bs-toggle="pill" data-bs-target="#videos" type="button">
+                        <i class="bi bi-play-circle me-2"></i>Videos
+                    </button>
+                </li>
+            </ul>
+
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+                <button class="btn btn-dark btn-sm rounded-pill px-3" data-filter="all">All</button>
+                <button class="btn btn-outline-secondary btn-sm rounded-pill px-3" data-filter="peaks">Peaks</button>
+                <button class="btn btn-outline-secondary btn-sm rounded-pill px-3" data-filter="expeditions">Expeditions</button>
+                <button class="btn btn-outline-secondary btn-sm rounded-pill px-3" data-filter="landscapes">Landscapes</button>
+                <button class="btn btn-outline-secondary btn-sm rounded-pill px-3" data-filter="climbing">Climbing</button>
+                <button class="btn btn-outline-secondary btn-sm rounded-pill px-3" data-filter="camps">Camps</button>
+            </div>
+
+            <div class="tab-content" id="galleryTabContent">
+                <div class="tab-pane fade show active" id="images" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-sm-6 col-lg-4 filterable-item" data-category="peaks">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80" class="img-fluid w-100" alt="Mountain Peak" style="height: 300px; object-fit: cover;">
+                                <div class="gallery-overlay text-white">
+                                    <div>
+                                        <h6 class="mb-1">Mount Rainier</h6>
+                                        <small>Washington, USA</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 filterable-item" data-category="expeditions">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1522163182402-834f871fd851?w=600&q=80" class="img-fluid w-100" alt="Expedition" style="height: 300px; object-fit: cover;">
+                                <div class="gallery-overlay text-white">
+                                    <div>
+                                        <h6 class="mb-1">Everest Expedition</h6>
+                                        <small>Nepal</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 filterable-item" data-category="landscapes">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" class="img-fluid w-100" alt="Landscape" style="height: 300px; object-fit: cover;">
+                                <div class="gallery-overlay text-white">
+                                    <div>
+                                        <h6 class="mb-1">Alpine Sunrise</h6>
+                                        <small>Swiss Alps</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 filterable-item" data-category="climbing">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=600&q=80" class="img-fluid w-100" alt="Climbing" style="height: 300px; object-fit: cover;">
+                                <div class="gallery-overlay text-white">
+                                    <div>
+                                        <h6 class="mb-1">Ice Climbing</h6>
+                                        <small>Chamonix, France</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 filterable-item" data-category="camps">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600&q=80" class="img-fluid w-100" alt="Camp" style="height: 300px; object-fit: cover;">
+                                <div class="gallery-overlay text-white">
+                                    <div>
+                                        <h6 class="mb-1">Base Camp</h6>
+                                        <small>Himalayas</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 filterable-item" data-category="peaks">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=600&q=80" class="img-fluid w-100" alt="Peak" style="height: 300px; object-fit: cover;">
+                                <div class="gallery-overlay text-white">
+                                    <div>
+                                        <h6 class="mb-1">Machapuchare</h6>
+                                        <small>Nepal</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 filterable-item" data-category="landscapes">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=600&q=80" class="img-fluid w-100" alt="Landscape" style="height: 300px; object-fit: cover;">
+                                <div class="gallery-overlay text-white">
+                                    <div>
+                                        <h6 class="mb-1">Mountain Valley</h6>
+                                        <small>Dolomites, Italy</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 filterable-item" data-category="expeditions">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=600&q=80" class="img-fluid w-100" alt="Expedition" style="height: 300px; object-fit: cover;">
+                                <div class="gallery-overlay text-white">
+                                    <div>
+                                        <h6 class="mb-1">Summit Push</h6>
+                                        <small>K2, Pakistan</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-lg-4 filterable-item" data-category="peaks">
+                            <div class="gallery-item">
+                                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=80" class="img-fluid w-100" alt="Peak" style="height: 300px; object-fit: cover;">
+                                <div class="gallery-overlay text-white">
+                                    <div>
+                                        <h6 class="mb-1">Starry Night</h6>
+                                        <small>Rocky Mountains</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="videos" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="video-card position-relative">
+                                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80" class="img-fluid rounded-3 w-100" alt="Video Thumbnail" style="height: 250px; object-fit: cover;">
+                                <div class="play-btn">
+                                    <i class="bi bi-play-fill text-dark"></i>
+                                </div>
+                                <div class="p-3">
+                                    <h6 class="mb-1">Everest Summit Documentary</h6>
+                                    <small class="text-muted">45:32</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="video-card position-relative">
+                                <img src="https://images.unsplash.com/photo-1522163182402-834f871fd851?w=600&q=80" class="img-fluid rounded-3 w-100" alt="Video Thumbnail" style="height: 250px; object-fit: cover;">
+                                <div class="play-btn">
+                                    <i class="bi bi-play-fill text-dark"></i>
+                                </div>
+                                <div class="p-3">
+                                    <h6 class="mb-1">K2 Winter Ascent</h6>
+                                    <small class="text-muted">1:23:45</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="video-card position-relative">
+                                <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=600&q=80" class="img-fluid rounded-3 w-100" alt="Video Thumbnail" style="height: 250px; object-fit: cover;">
+                                <div class="play-btn">
+                                    <i class="bi bi-play-fill text-dark"></i>
+                                </div>
+                                <div class="p-3">
+                                    <h6 class="mb-1">Ice Climbing Techniques</h6>
+                                    <small class="text-muted">18:20</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img src="" alt="Gallery Image" id="lightbox-img">
+    </div>
+
+       <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="mb-3">
+                        <i class="bi bi-triangle-fill text-warning me-2"></i>
+                        <span class="text-warning">Path To Peaks</span>
+                    </h5>
+                    <p class="text-white-50 small">Your comprehensive guide to the world of mountaineering.</p>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="mb-3">Explore</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+                        <li><a href="records.html" class="text-white-50 text-decoration-none">Records</a></li>
+                        <li><a href="gallery.html" class="text-white-50 text-decoration-none">Gallery</a></li>
+                        <li><a href="news.html" class="text-white-50 text-decoration-none">News</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="mb-3">Resources</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="organizations.html" class="text-white-50 text-decoration-none">Organizations</a></li>
+                        <li><a href="guidelines.html" class="text-white-50 text-decoration-none">Guidelines</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="mb-3">Contact</h6>
+                    <ul class="list-unstyled small text-white-50">
+                        <li><i class="bi bi-envelope text-warning me-2"></i>info@pathtopeaks.com</li>
+                        <li><i class="bi bi-telephone text-warning me-2"></i>+123 456 789</li>
+                        <li><i class="bi bi-geo-alt text-warning me-2"></i>Mountain View, Colorado, USA</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="container text-center">
+            <div class="mb-3">
+                <a href="#" class="text-white me-3"><i class="bi bi-facebook fs-4"></i></a>
+                <a href="#" class="text-white me-3"><i class="bi bi-twitter fs-4"></i></a>
+                <a href="#" class="text-white me-3"><i class="bi bi-instagram fs-4"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-linkedin fs-4"></i></a>
+            </div>
+            <hr class="my-4 border-secondary">
+            <p class="text-center text-white-50 small mb-0">© 2025 Path To Peaks. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

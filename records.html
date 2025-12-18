@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Records - Path To Peaks</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-triangle-fill text-warning"></i>
+                <span>Path To Peaks</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="records.html">Records</a></li>
+                    <li class="nav-item"><a class="nav-link" href="organizations.html">Organizations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+                    <li class="nav-item"><a class="nav-link" href="guidelines.html">Guidelines</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header" style="background-image: url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1920&q=80');">
+        <div class="container text-center text-white">
+            <h1 class="display-3 fw-bold">Mountaineering Records</h1>
+            <p class="lead text-white-50">Celebrating legendary achievements and record-breaking ascents</p>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <ul class="nav nav-pills justify-content-center mb-5" id="recordsTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="peaks-tab" data-bs-toggle="pill" data-bs-target="#peaks" type="button">
+                        <i class="bi bi-triangle me-2"></i>Highest Peaks
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="speed-tab" data-bs-toggle="pill" data-bs-target="#speed" type="button">
+                        <i class="bi bi-stopwatch me-2"></i>Speed Records
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="climbers-tab" data-bs-toggle="pill" data-bs-target="#climbers" type="button">
+                        <i class="bi bi-person-fill me-2"></i>Legendary Climbers
+                    </button>
+                </li>
+            </ul>
+
+             <div class="tab-content">
+                <div class="tab-pane fade show active" id="peaks" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card record-card border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4">
+                                    <div class="d-flex justify-content-between mb-3">
+                                        <span class="badge bg-warning text-dark fs-5" style="color:yellow;">#1</span>
+                                        <span class="badge bg-light text-dark">Nepal/China</span>
+                                    </div>
+                                    <h4 class="fw-bold text-warning">Mount Everest</h4>
+                                    <p class="display-6 fw-bold text-warning mb-2" style="color:rgb(251, 255, 0);">8,849m</p>
+                                    <p class="small text-warning">First summit: 1953 (Hillary & Tenzing)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card record-card border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4">
+                                    <div class="d-flex justify-content-between mb-3">
+                                        <span class="badge bg-primary text-dark fs-5">#2</span>
+                                        <span class="badge bg-light text-dark">Pakistan/China</span>
+                                    </div>
+                                    <h4 class="fw-bold text-primary">K2</h4>
+                                    <p class="display-6 fw-bold text-primary mb-2">8,611m</p>
+                                    <p class="small text-primary">First summit: 1954 (Italian expedition)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card record-card border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4">
+                                    <div class="d-flex justify-content-between mb-3">
+                                        <span class="badge bg-success text-dark fs-5">#3</span>
+                                        <span class="badge bg-light text-dark">Nepal/India</span>
+                                    </div>
+                                    <h4 class="fw-bold text-success">Kangchenjunga</h4>
+                                    <p class="display-6 fw-bold text-success mb-2">8,586m</p>
+                                    <p class="small text-success">First summit: 1955 (British expedition)</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card record-card border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4">
+                                    <div class="d-flex justify-content-between mb-3">
+                                        <span class="badge bg-danger text-dark fs-5">#4</span>
+                                        <span class="badge bg-light text-dark">Nepal/China</span>
+                                    </div>
+                                    <h4 class="fw-bold text-danger">Lhotse</h4>
+                                    <p class="display-6 fw-bold text-danger mb-2">8,516m</p>
+                                    <p class="small text-danger">First summit: 1956 (Swiss expedition)</p>
+                                </div>
+                            </div>
+                        </div>
+                              <div class="col-md-6 col-lg-4">
+                        <div class="card record-card border-0 shadow-sm" data-color="gray">
+                            <div class="card-body p-4">
+                                <div class="d-flex justify-content-between mb-3">
+                                    <span class="badge text-dark fs-5" style="background-color:#1abc9c;">#5</span>
+                                    <span class="badge bg-light text-dark">Nepal/China</span>
+                                </div>
+                                <h4 class="fw-bold" style="color:#1abc9c;">Makalu</h4>
+                                <p class="display-6 fw-bold mb-2" style="color:#1abc9c;">8,485m</p>
+                                <p class="small" style="color:#1abc9c;">First summit: 1955</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card record-card border-0 shadow-sm" data-color="gray">
+                            <div class="card-body p-4">
+                                <div class="d-flex justify-content-between mb-3">
+                                    <span class="badge bg-purple text-dark fs-5">#6</span>
+                                    <span class="badge bg-light text-dark">Nepal/China</span>
+                                </div>
+                                <h4 class="fw-bold text-purple" style="color:#8b00ff;">Cho Oyu</h4>
+                                <p class="display-6 fw-bold text-purple mb-2" style="color:#8b00ff;">8,188m</p>
+                                <p class="small text-purple" style="color:#8b00ff;">First summit: 1954</p>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="speed" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <div class="card record-card border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4">
+                                    <div class="d-flex align-items-center mb-3">
+                                        <i class="bi bi-stopwatch-fill text-warning fs-3 me-3"></i>
+                                        <div>
+                                            <h5 class="mb-0">Everest Speed Record</h5>
+                                            <small class="text-muted">From Base Camp to Summit</small>
+                                        </div>
+                                    </div>
+                                    <p class="display-5 fw-bold text-warning mb-2">8h 10m</p>
+                                    <p class="mb-1"><strong>Lakpa Gelu Sherpa</strong></p>
+                                    <p class="text-muted small mb-0">Set in May 2003</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="card record-card border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4">
+                                    <div class="d-flex align-items-center mb-3">
+                                        <i class="bi bi-stopwatch-fill text-primary fs-3 me-3"></i>
+                                        <div>
+                                            <h5 class="mb-0">All 14 Eight-Thousanders</h5>
+                                            <small class="text-muted">Speed completion record</small>
+                                        </div>
+                                    </div>
+                                    <p class="display-5 fw-bold text-primary mb-2">189 days</p>
+                                    <p class="mb-1"><strong>Nirmal Purja</strong></p>
+                                    <p class="text-muted small mb-0">Completed in 2019</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="card record-card border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4">
+                                    <div class="d-flex align-items-center mb-3">
+                                        <i class="bi bi-stopwatch-fill text-success fs-3 me-3"></i>
+                                        <div>
+                                            <h5 class="mb-0">K2 Speed Record</h5>
+                                            <small class="text-muted">From Base Camp to Summit</small>
+                                        </div>
+                                    </div>
+                                    <p class="display-5 fw-bold text-success mb-2">10h 30m</p>
+                                    <p class="mb-1"><strong>Andrzej Bargiel</strong></p>
+                                    <p class="text-muted small mb-0">Set in July 2018</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="card record-card border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4">
+                                    <div class="d-flex align-items-center mb-3">
+                                        <i class="bi bi-stopwatch-fill text-danger fs-3 me-3"></i>
+                                        <div>
+                                            <h5 class="mb-0">Mont Blanc Speed</h5>
+                                            <small class="text-muted">Round trip from Chamonix</small>
+                                        </div>
+                                    </div>
+                                    <p class="display-5 fw-bold text-danger mb-2">4h 57m</p>
+                                    <p class="mb-1"><strong>Kílian Jornet</strong></p>
+                                    <p class="text-muted small mb-0">Set in July 2013</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-pane fade" id="climbers" role="tabpanel">
+                    <div class="row g-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card record-card h-100 border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4 text-center">
+                                    <div class="rounded-circle bg-warning bg-opacity-10 p-4 d-inline-block mb-3">
+                                        <i class="bi bi-person-fill text-warning fs-1"></i>
+                                    </div>
+                                    <h5 class="fw-bold">Reinhold Messner</h5>
+                                    <span class="badge bg-warning text-dark mb-3">Italy</span>
+                                    <p class="text-muted small">First to climb all 14 eight-thousanders. First solo ascent of Everest without oxygen (1980).</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card record-card h-100 border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4 text-center">
+                                    <div class="rounded-circle bg-primary bg-opacity-10 p-4 d-inline-block mb-3">
+                                        <i class="bi bi-person-fill text-primary fs-1"></i>
+                                    </div>
+                                    <h5 class="fw-bold">Sir Edmund Hillary</h5>
+                                    <span class="badge bg-primary mb-3">New Zealand</span>
+                                    <p class="text-muted small">First confirmed summit of Everest with Tenzing Norgay (1953). Pioneer of Himalayan climbing.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card record-card h-100 border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4 text-center">
+                                    <div class="rounded-circle bg-success bg-opacity-10 p-4 d-inline-block mb-3">
+                                        <i class="bi bi-person-fill text-success fs-1"></i>
+                                    </div>
+                                    <h5 class="fw-bold">Tenzing Norgay</h5>
+                                    <span class="badge bg-success mb-3">Nepal/India</span>
+                                    <p class="text-muted small">First confirmed summit of Everest with Hillary. Legendary Sherpa mountaineer.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card record-card h-100 border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4 text-center">
+                                    <div class="rounded-circle bg-danger bg-opacity-10 p-4 d-inline-block mb-3">
+                                        <i class="bi bi-person-fill text-danger fs-1"></i>
+                                    </div>
+                                    <h5 class="fw-bold">Nirmal Purja</h5>
+                                    <span class="badge bg-danger mb-3">Nepal</span>
+                                    <p class="text-muted small">All 14 eight-thousanders in 189 days. Known as "Nims" - modern mountaineering legend.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card record-card h-100 border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4 text-center">
+                                    <div class="rounded-circle bg-purple bg-opacity-10 p-4 d-inline-block mb-3">
+                                        <i class="bi bi-person-fill text-purple fs-1"></i>
+                                    </div>
+                                    <h5 class="fw-bold">Junko Tabei</h5>
+                                    <span class="badge bg-purple mb-3">Japan</span>
+                                    <p class="text-muted small">First woman to summit Everest (1975). First woman to complete Seven Summits.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card record-card h-100 border-0 shadow-sm" data-color="gray">
+                                <div class="card-body p-4 text-center">
+                                    <div class="rounded-circle bg-info bg-opacity-10 p-4 d-inline-block mb-3">
+                                        <i class="bi bi-person-fill text-info fs-1"></i>
+                                    </div>
+                                    <h5 class="fw-bold">Kílian Jornet</h5>
+                                    <span class="badge bg-info text-dark mb-3">Spain</span>
+                                    <p class="text-muted small">Ultra-distance mountain runner. Multiple speed records on major peaks.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-6 col-md-3">
+                    <p class="display-4 fw-bold text-warning mb-0">14</p>
+                    <p class="text-white-50">Eight-Thousanders</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <p class="display-4 fw-bold text-warning mb-0">6,000+</p>
+                    <p class="text-white-50">Everest Summits</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <p class="display-4 fw-bold text-warning mb-0">1953</p>
+                    <p class="text-white-50">First Everest Summit</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <p class="display-4 fw-bold text-warning mb-0">8,849m</p>
+                    <p class="text-white-50">Highest Point</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="mb-3">
+                        <i class="bi bi-triangle-fill text-warning me-2"></i>
+                        <span class="text-warning">Path To Peaks</span>
+                    </h5>
+                    <p class="text-white-50 small">Your comprehensive guide to the world of mountaineering. Explore, learn, and conquer new heights.</p>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="mb-3">Explore</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+                        <li><a href="records.html" class="text-white-50 text-decoration-none">Records</a></li>
+                        <li><a href="gallery.html" class="text-white-50 text-decoration-none">Gallery</a></li>
+                        <li><a href="news.html" class="text-white-50 text-decoration-none">News</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="mb-3">Resources</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="organizations.html" class="text-white-50 text-decoration-none">Organizations</a></li>
+                        <li><a href="guidelines.html" class="text-white-50 text-decoration-none">Guidelines</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="mb-3">Contact</h6>
+                    <ul class="list-unstyled small text-white-50">
+                        <li><i class="bi bi-envelope text-warning me-2"></i>info@pathtopeaks.com</li>
+                        <li><i class="bi bi-telephone text-warning me-2"></i>+123 456 789</li>
+                        <li><i class="bi bi-geo-alt text-warning me-2"></i>Mountain View, Colorado, USA</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="container text-center">
+            <div class="mb-3">
+                <a href="#" class="text-white me-3"><i class="bi bi-facebook fs-4"></i></a>
+                <a href="#" class="text-white me-3"><i class="bi bi-twitter fs-4"></i></a>
+                <a href="#" class="text-white me-3"><i class="bi bi-instagram fs-4"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-linkedin fs-4"></i></a>
+            </div>
+            <hr class="my-4 border-secondary">
+            <p class="text-center text-white-50 small mb-0">©2025 Path To Peaks. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
